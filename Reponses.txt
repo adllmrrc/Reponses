@@ -1,0 +1,13 @@
+1) Qu'est-ce que Git ? Quelle différence avec GitHub ? Git est un logiciel de gestion de versions distribué, utilisé localement. GitHub est une plateforme en ligne qui héberge des repositories Git et facilite leur partage et leur collaboration.
+2) Qu'est-ce qu'un repository ?  espace de stockage qui contient les fichiers d'un projet ainsi que l'historique de leurs modifications.
+3) Qu'est-ce qu'un commit ? Un push ? Un pull ? Un commit enregistre un ensemble de modifications dans l'historique local. Un push envoie les commits locaux vers un repository distant. Un pull récupère les modifications du repository distant et les intègre au repository local.
+4) À quoi sert le fichier README.md dans un repository GitHub ? explique  son objectif, son installation, son utilisation et les informations importantes pour les contributeurs.
+5) Comment récupérer un repository GitHub en ligne de commande sur une invite de commande ? Il faut utiliser la commande « git clone (url du repo) »
+
+Quelques questions sur les OS et plus particulièrement Linux :
+
+1) Qu'est-ce qu'un OS ? À quoi cela sert-il ?  logiciel  qui gère les ressources matérielles et permet aux autres logiciels de fonctionner 
+2) Quelles sont les 3 principales familles d'OS ?  Windows, macOS et Linux/Unix.
+3) Linux est-il un OS ou une famille d'OS ? Linux est un noyau. Par extension, on parle de famille d'OS Linux pour désigner les distributions qui utilisent ce noyau.
+4) Donnez-moi 4 OS à noyau Linux : Ubuntu, Debian, Kali Linux et Parrot OS.
+5) Quelle est la particularité principale des OS Linux par rapport aux autres ?  libres et open source 
